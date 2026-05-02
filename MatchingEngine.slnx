@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MatchingEngine/MatchingEngine.vcxproj" Id="e5fe9767-d961-49f4-a145-aefc4a43eeb8" />
+</Solution>
